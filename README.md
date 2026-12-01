@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="https://tse3.mm.bing.net/th/id/OIP.3wst1_RnHPAG5GNuFlpDewHaNK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Jonah Andersson with Learning Microsoft Azure book" width="220" />
-</p>
-
-<p align="center">
   <img src="https://media.licdn.com/dms/image/v2/D4D12AQGOXkzdA7JmIQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1735660876224?e=2147483647&v=beta&t=itPTZEuXYdA1r8iCQOpm-ilchvW8XxTRrgleJlK-KFw" alt="Jonah Andersson article cover" width="460" />
 </p>
 
